@@ -1,0 +1,4 @@
+order_id,customer,item,qty,status,eta
+PO-1001,Patil Traders,mild steel pipe 25mm,100,DISPATCHED,2026-12-12
+PO-1002,Anita Enterprises,gi wire 2mm,10,PROCESSING,2026-12-15
+PO-1003,Rahul Fabricators,hex bolt m10,500,DELAYED,2026-12-20

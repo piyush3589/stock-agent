@@ -1,0 +1,8 @@
+sku,name,unit,price,stock
+MS-PIPE-25,mild steel pipe 25mm,pcs,420,120
+MS-PIPE-40,mild steel pipe 40mm,pcs,690,60
+SS-SHEET-2,stainless steel sheet 2mm,pcs,3150,15
+GI-WIRE-2,gi wire 2mm,kg,88,500
+HEX-BOLT-M10,hex bolt m10,pcs,12,2000
+HEX-NUT-M10,hex nut m10,pcs,6,3000
+WELD-ROD-3,welding rod 3.15mm,box,540,40
